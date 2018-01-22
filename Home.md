@@ -7,13 +7,13 @@ Welcome to the MAD-Integrationproject wiki!
     <th>Age</th>
   </tr>
   <tr>
-    <td>Jill</td>
-    <td>Smith</td> 
-    <td>50</td>
+    <td>Raphael</td>
+    <td>Müller</td> 
+    <td></td>
   </tr>
   <tr>
-    <td>Eve</td>
-    <td>Jackson</td> 
-    <td>94</td>
+    <td></td>
+    <td></td> 
+    <td></td>
   </tr>
 </table>
